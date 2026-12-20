@@ -1,0 +1,54 @@
+# day 3 exception handling
+
+# example 1  exception handling
+try:
+    num1 = int(input("Enter the first number: "))
+    num2 = int(input("Enter the second number: "))
+
+    result = num1 / num2
+
+    print("Result:", result)
+
+except ZeroDivisionError:
+    print("Error: Cannot divide by zero.")
+
+except ValueError:
+    print("Error: Please enter valid numbers.")
+
+finally:
+    print("Program execution completed.")
+
+# example 2: zero division error
+try:
+    num = 10 / 0
+    print(num)
+
+except ZeroDivisionError:
+    print("Cannot divide by zero")
+
+    # example 3: value error
+try:
+    age = int("hello")
+    print(age)
+
+except ValueError:
+    print("Invalid value")
+
+    # example 4: index error
+try:
+    numbers = [10, 20, 30]
+    print(numbers[5])
+
+except IndexError:
+    print("Index is out of range")
+
+    # example 5: finally blocks
+try:
+    num = 10
+    print("Number:", num)
+
+except:
+    print("An error occurred")
+
+finally:
+    print("Program completed")
