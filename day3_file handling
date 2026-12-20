@@ -1,0 +1,86 @@
+day3 file handling
+
+example 1
+#  File Handling
+
+file = open("student.txt", "w")
+
+file.write("Student Name: Anu\n")
+file.write("Department: CSE\n")
+file.write("Age: 21\n")
+file.write("College: Engineering College\n")
+
+file.close()
+
+file = open("student.txt", "r")
+
+content = file.read()
+
+print("Student Information:")
+print(content)
+
+file.close()
+
+# example 2
+# Writing Data into a File
+
+file = open("college.txt", "w")
+
+file.write("College Information\n")
+file.write("Department: Computer Science\n")
+file.write("Course: Python Programming\n")
+file.write("Academic Year: 2026\n")
+
+file.close()
+
+print("Data successfully written into the file.")
+
+file = open("college.txt", "r")
+print(file.read())
+file.close()
+
+# example 3
+# Reading Data from a File
+
+file = open("details.txt", "w")
+
+file.write("Name: Priya\n")
+file.write("Age: 22\n")
+file.write("Department: CSE\n")
+
+file.close()
+
+file = open("details.txt", "r")
+
+print("Reading File Content:")
+
+for line in file:
+    print(line.strip())
+
+file.close()
+
+print("File reading completed.")
+
+# example 4
+# Appending Data into a File
+
+file = open("course.txt", "w")
+
+file.write("Python Programming\n")
+file.write("Java Programming\n")
+
+file.close()
+
+file = open("course.txt", "a")
+
+file.write("Web Development\n")
+file.write("Data Science\n")
+
+file.close()
+
+file = open("course.txt", "r")
+
+print("Available Courses:")
+print(file.read())
+
+file.close()
