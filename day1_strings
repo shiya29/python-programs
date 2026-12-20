@@ -1,0 +1,68 @@
+#day_1 strings
+
+# example 1: Creating and Displaying Strings
+
+student_name = "Anu"
+department = "Computer Science"
+college = "Engineering College"
+
+print("Student Name:", student_name)
+print("Department:", department)
+print("College:", college)
+print("Name Length:", len(student_name))
+print("Department Length:", len(department))
+
+# example 2: String Concatenation
+
+first_name = "Anu"
+last_name = "Shree"
+
+full_name = first_name + " " + last_name
+
+course = "Python"
+message = "Welcome to " + course + " Programming"
+
+print("First Name:", first_name)
+print("Last Name:", last_name)
+print("Full Name:", full_name)
+print(message)
+
+#example 3: String Slicing
+
+language = "Python Programming"
+
+print("Original String:", language)
+print("First Six Characters:", language[0:6])
+print("First Character:", language[0])
+print("Last Character:", language[-1])
+print("First Word:", language[:6])
+print("Second Word:", language[7:])
+print("Reverse String:", language[::-1])
+
+# example 4: String Methods
+
+text = "python programming"
+
+print("Original:", text)
+print("Uppercase:", text.upper())
+print("Lowercase:", text.lower())
+print("Capitalized:", text.capitalize())
+print("Title Case:", text.title())
+print("Replace:", text.replace("python", "Java"))
+print("Count of 'm':", text.count("m"))
+
+# example 5:Checking and Searching Strings
+
+message = "Learning Python is interesting"
+
+print("Original Message:", message)
+print("Starts with Learning:", message.startswith("Learning"))
+print("Ends with interesting:", message.endswith("interesting"))
+print("Position of Python:", message.find("Python"))
+print("Python is present:", "Python" in message)
+print("Java is present:", "Java" in message)
+
+if "Python" in message:
+    print("Python is available in the message")
+else:
+    print("Python is not available")
