@@ -17,6 +17,17 @@ print("Type of Marks:", type(marks))
 print("Type of Year:", type(year))
 print("Type of Salary:", type(salary))
 
+output
+
+Age: 21
+Marks: 95
+Year: 2026
+Salary: 25000
+Type of Age: <class 'int'>
+Type of Marks: <class 'int'>
+Type of Year: <class 'int'>
+Type of Salary: <class 'int'>
+
 
 # Example 2: Float Data Type
 
@@ -34,6 +45,16 @@ print(type(height))
 print(type(weight))
 print(type(price))
 print(type(percentage))
+
+output
+Height: 5.6
+Weight: 55.5
+Price: 250.75
+Percentage: 89.5
+<class 'float'>
+<class 'float'>
+<class 'float'>
+<class 'float'>
 
 
 # Example 3: String Data Type
@@ -53,6 +74,16 @@ print(type(city))
 print(type(department))
 print(type(language))
 
+output
+Name: Anushiya
+City: Chennai
+Department: Computer Science
+Language: Python
+<class 'str'>
+<class 'str'>
+<class 'str'>
+<class 'str'>
+
 
 # Example 4: Boolean Data Type
 
@@ -70,6 +101,16 @@ print(type(is_student))
 print(type(is_working))
 print(type(is_completed))
 print(type(is_absent))
+
+output
+Is Student: True
+Is Working: False
+Is Completed: True
+Is Absent: False
+<class 'bool'>
+<class 'bool'>
+<class 'bool'>
+<class 'bool'>
 
 
 # example 5: Data Types 
@@ -93,3 +134,17 @@ print(type(age))
 print(type(height))
 print(type(marks))
 print(type(is_student))
+
+output
+Name: Anushiya
+Age: 21
+Height: 5.4
+Marks: 85.5
+Student: True
+
+Data Types:
+<class 'str'>
+<class 'int'>
+<class 'float'>
+<class 'float'>
+<class 'bool'>
